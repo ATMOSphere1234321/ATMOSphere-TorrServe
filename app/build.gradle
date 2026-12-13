@@ -62,6 +62,7 @@ android {
         targetCompatibility JavaVersion.VERSION_21
     }
     packagingOptions {
+        jniLibs.useLegacyPackaging = false
         resources.excludes += "DebugProbesKt.bin"
     }
     // namespace MUST match the Java/Kotlin package root in src/main/java/.
